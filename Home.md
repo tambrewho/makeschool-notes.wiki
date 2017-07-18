@@ -22,10 +22,10 @@ Welcome to the makeschool-notes wiki!
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+[The MakeSchool Notes application will provide you with an easy way to record any thoughts, plans, reminders, and more. Now with CoreData, the notes you add will be stored in the app to look back on.]
 
 #### Audience
-[who is this app targeting?]
+[It targets anyone that needs an app that records and keeps any thought processes they have. ]
 
 #### Experience
 [how will your users interact with this app?]
